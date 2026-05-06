@@ -204,5 +204,3 @@ Generated outputs are ignored by Git.
   compiling GNINA from source.
 - The upstream GNINA `v1.3.2` release notes state that the release build
   requires cuDNN 9 and that the CUDA 12.8 binary is needed for the latest cards.
-- The current directory is not initialized as a Git repository. Initialize or
-  add this folder to your intended repository before committing.
